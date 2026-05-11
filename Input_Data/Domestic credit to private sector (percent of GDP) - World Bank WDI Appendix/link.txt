@@ -1,0 +1,4 @@
+https://api.worldbank.org/v2/en/indicator/FS.AST.PRVT.GD.ZS?downloadformat=csv
+
+World Bank WDI indicator FS.AST.PRVT.GD.ZS, Domestic credit to private sector (% of GDP).
+Downloaded for appendix-only finance coverage extension. Main finance specifications retain GFDD.DI.12.

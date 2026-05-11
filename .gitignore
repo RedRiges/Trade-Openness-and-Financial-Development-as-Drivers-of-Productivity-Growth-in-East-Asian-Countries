@@ -1,0 +1,42 @@
+# macOS and editor metadata
+.DS_Store
+*/.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python runtime/cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# R session/cache files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Local environment files
+.env
+.env.*
+
+# Temporary logs and scratch output
+*.tmp
+*.bak
+*.log
+
+python/build_result_tables_rq1.py
+python/build_result_tables_rq2.py
+python/build_result_tables_rq3.py
+python/build_section32_data_tables.py
+python/build_appendix_unified_workbook.py
+
+var/financial_development_index_imf (archive).csv
+var/liquid_liabilities_to_gdp (archive).csv
+Input_Data/Financial Development Index (FDI) - IMF/
+Input_Data/Liquid liabilities to GDP - World Bank/

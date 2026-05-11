@@ -1,0 +1,4 @@
+| variable_id | role | used_in | source | coverage_treatment | note |
+| --- | --- | --- | --- | --- | --- |
+| private_credit_to_gdp | main_finance_variable | main RQ1/RQ2/RQ3 specifications | World Bank Global Financial Development Database GFDD.DI.12 | Retained unchanged; Taiwan supplemented from CBC/DGBAS national sources where present. | Main estimates are intentionally unbalanced where GFDD coverage ends before 2023. |
+| private_credit_to_gdp_appendix_wdi_extended | appendix_extension_proxy | appendix RQ1/RQ2 finance coverage robustness only | GFDD.DI.12 level through 2021 plus WDI FS.AST.PRVT.GD.ZS movement for missing 2022-2023 values | 2021 equals the main GFDD/Taiwan value. Missing 2022-2023 observations are ratio-spliced using WDI year-to-year movements where WDI data are available. | This proxy is not used in main specifications and should be labelled as an appendix extension. |

@@ -1,0 +1,4 @@
+Title: South Korea vs Peer Average Around Break Years
+
+Caption note:
+Sources: Penn World Table 11.0 (rtfpna), World Bank WDI (NE.IMP.GNFS.ZS), World Bank GFDD (GFDD.DI.12), Taiwan DGBAS/CBC. Note: Growth rates are computed as 100 × Δln(x). Event lines: 1997 Asian crisis onset; 1998 Korean restructuring break; 2008 global financial crisis; 2020 pandemic shock. Peer average is the unweighted annual mean across CHN, JPN, TWN.

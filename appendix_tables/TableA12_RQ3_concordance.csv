@@ -1,0 +1,29 @@
+ISIC Rev.2 code,Source industry,External-finance dependence,Asia KLEMS group,Matched ISIC Rev.3.1 divisions,Mapping confidence
+311,Food products,0.14,"15t16 - Food, beverages, tobacco",15,high
+313,Beverages,0.08,"15t16 - Food, beverages, tobacco",15,high
+314,Tobacco,-0.45,"15t16 - Food, beverages, tobacco",16,high
+321,Textiles,0.40,"17t19 - Textiles, leather, footwear",17|18,high
+322,"Wearing apparel, except footwear",0.03,"17t19 - Textiles, leather, footwear",18,high
+323,Leather and fur products,-0.14,"17t19 - Textiles, leather, footwear",18|19,high
+324,"Footwear, except rubber or plastic",-0.08,"17t19 - Textiles, leather, footwear",19,high
+331,"Wood products, except furniture",0.28,20 - Wood and wood products,20,high
+341,Paper products,0.18,"21t22 - Paper, printing, publishing",21,medium
+342,Printing and publishing,0.20,"21t22 - Paper, printing, publishing",21|22,high
+353,Petroleum refineries,0.04,23 - Petroleum and coal products,23,high
+354,Misc. petroleum and coal products,0.33,23 - Petroleum and coal products,23,medium
+351,Industrial chemicals,0.25,24 - Chemicals,24,high
+352,Other chemical product,0.22,24 - Chemicals,24,high
+355,Rubber products,0.23,25 - Rubber and plastics,25,medium
+356,Plastic products,1.14,25 - Rubber and plastics,25,medium
+361,"Pottery, china, earthenware",-0.15,26 - Non-metallic minerals,26,high
+362,Glass and products,0.53,26 - Non-metallic minerals,26,high
+369,Other non-metallic mineral products,0.06,26 - Non-metallic minerals,26,medium
+371,Iron and steel,0.09,27t28 - Metals and fabricated metal,27|28,high
+372,Non-ferrous metals,0.01,27t28 - Metals and fabricated metal,27|28,high
+381,Fabricated metal products,0.24,27t28 - Metals and fabricated metal,27|28,high
+382,Non-electrical machinery,0.45,29 - Machinery n.e.c.,29,medium
+383,Electrical machinery,0.77,30t33 - Electrical and optical equipment,31|32|33,high
+385,Professional and scientific equipment,0.96,30t33 - Electrical and optical equipment,30|31|33,high
+384,Transport equipment,0.31,34t35 - Transport equipment,34|35,high
+332,"Furniture and fixtures, excl. metal",0.24,36t37 - Manufacturing n.e.c.; recycling,36,high
+390,Other manufacturing,0.47,36t37 - Manufacturing n.e.c.; recycling,36,medium

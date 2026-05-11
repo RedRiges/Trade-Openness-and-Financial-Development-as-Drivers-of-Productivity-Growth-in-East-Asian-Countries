@@ -1,0 +1,15 @@
+variable,definition,unit,source,used_in
+PWT TFP,Aggregate TFP series used as the main productivity measure. (2017 = 1),Index,Penn World Table 11.0 (GGDC),"RQ1, RQ2"
+Cobb-Douglas TFP,"Alternative TFP series derived from PWT real output, capital, labor, and human capital.",Residual level,Derived from Penn World Table 11.0,"RQ1, RQ2"
+Imports/GDP,Imports of goods and services as a share of GDP.,Share of GDP,World Bank WDI and Taiwan DGBAS supplement,"RQ1, RQ2"
+Trade/GDP,Exports plus imports as a share of GDP.,Share of GDP,World Bank WDI and Taiwan DGBAS supplement,RQ1 robustness
+Credit/GDP,Domestic private credit relative to GDP.,Share of GDP,World Bank GFDD and Taiwan CBC/DGBAS,"RQ1, RQ2, RQ3"
+Credit base / credit excess,Piecewise split of Credit/GDP around the 100 percent of GDP threshold.,Share of GDP,Constructed from Credit/GDP series,RQ1
+Population growth,Annual population growth rate.,Annual percent,World Bank WDI and Taiwan DGBAS supplement,"RQ1, RQ2"
+Institutional quality,"Mean&aggregate of WGI estimates for control of corruption, rule of law, and government effectiveness.",WGI estimate scale,World Governance Indicators (WGI),"RQ1, RQ2"
+Capital-account openness (kaopen),Chinn-Ito capital-account openness index.,Index,Chinn-Ito KAOPEN dataset,RQ1 robustness
+Inflation,Annual CPI inflation rate.,Annual percent,World Bank WDI and Taiwan CPI supplement,RQ1 robustness
+Korea and post-1999 indicators,Country and post-period indicators used to construct the RQ2 treatment term.,0/1 indicators,Constructed from country identifier and year,RQ2
+Korean industry TFP,Industry-level manufacturing TFP series used to construct RQ3 productivity growth. (2000 = 100),Index ,Asia KLEMS Korea manufacturing,RQ3
+External-finance dependence,Industry-level dependence on external finance.,Ratio,Igan and Mirzaei industry table and UN ISIC concordance,RQ3
+Bank assets/GDP,Deposit money banks' assets relative to GDP.,Share of GDP,World Bank GFDD,RQ3

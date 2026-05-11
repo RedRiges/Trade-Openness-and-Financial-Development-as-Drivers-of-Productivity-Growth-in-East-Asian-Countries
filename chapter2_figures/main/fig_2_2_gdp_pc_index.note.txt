@@ -1,0 +1,4 @@
+Title: Real GDP per Capita Index (1990=100)
+
+Caption note:
+Sources: Penn World Table 11.0 (GGDC), rgdpna and pop.

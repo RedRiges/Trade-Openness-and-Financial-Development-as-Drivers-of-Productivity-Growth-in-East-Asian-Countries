@@ -1,0 +1,85 @@
+sample,country_code,country,variable,n_nonmissing,coverage_share_1990_2023,first_year,last_year
+with_hkg,CHN,China,gdp_growth,33,0.9705882352941176,1991.0,2023.0
+with_hkg,CHN,China,gdp_pc,34,1.0,1990.0,2023.0
+with_hkg,CHN,China,gdp_pc_index_1990,34,1.0,1990.0,2023.0
+with_hkg,CHN,China,rtfpna,34,1.0,1990.0,2023.0
+with_hkg,CHN,China,rtfpna_index_1990,34,1.0,1990.0,2023.0
+with_hkg,CHN,China,tfp_growth_rtfpna,33,0.9705882352941176,1991.0,2023.0
+with_hkg,CHN,China,import_share,34,1.0,1990.0,2023.0
+with_hkg,CHN,China,trade_share,34,1.0,1990.0,2023.0
+with_hkg,CHN,China,credit_share,32,0.9411764705882353,1990.0,2021.0
+with_hkg,CHN,China,inflation,30,0.8823529411764706,1994.0,2023.0
+with_hkg,CHN,China,kaopen_used,34,1.0,1990.0,2023.0
+with_hkg,CHN,China,wgi_inst_quality,25,0.7352941176470589,1996.0,2023.0
+with_hkg,JPN,Japan,gdp_growth,33,0.9705882352941176,1991.0,2023.0
+with_hkg,JPN,Japan,gdp_pc,34,1.0,1990.0,2023.0
+with_hkg,JPN,Japan,gdp_pc_index_1990,34,1.0,1990.0,2023.0
+with_hkg,JPN,Japan,rtfpna,34,1.0,1990.0,2023.0
+with_hkg,JPN,Japan,rtfpna_index_1990,34,1.0,1990.0,2023.0
+with_hkg,JPN,Japan,tfp_growth_rtfpna,33,0.9705882352941176,1991.0,2023.0
+with_hkg,JPN,Japan,import_share,34,1.0,1990.0,2023.0
+with_hkg,JPN,Japan,trade_share,34,1.0,1990.0,2023.0
+with_hkg,JPN,Japan,credit_share,32,0.9411764705882353,1990.0,2021.0
+with_hkg,JPN,Japan,inflation,34,1.0,1990.0,2023.0
+with_hkg,JPN,Japan,kaopen_used,34,1.0,1990.0,2023.0
+with_hkg,JPN,Japan,wgi_inst_quality,25,0.7352941176470589,1996.0,2023.0
+with_hkg,KOR,South Korea,gdp_growth,33,0.9705882352941176,1991.0,2023.0
+with_hkg,KOR,South Korea,gdp_pc,34,1.0,1990.0,2023.0
+with_hkg,KOR,South Korea,gdp_pc_index_1990,34,1.0,1990.0,2023.0
+with_hkg,KOR,South Korea,rtfpna,34,1.0,1990.0,2023.0
+with_hkg,KOR,South Korea,rtfpna_index_1990,34,1.0,1990.0,2023.0
+with_hkg,KOR,South Korea,tfp_growth_rtfpna,33,0.9705882352941176,1991.0,2023.0
+with_hkg,KOR,South Korea,import_share,34,1.0,1990.0,2023.0
+with_hkg,KOR,South Korea,trade_share,34,1.0,1990.0,2023.0
+with_hkg,KOR,South Korea,credit_share,32,0.9411764705882353,1990.0,2021.0
+with_hkg,KOR,South Korea,inflation,34,1.0,1990.0,2023.0
+with_hkg,KOR,South Korea,kaopen_used,34,1.0,1990.0,2023.0
+with_hkg,KOR,South Korea,wgi_inst_quality,25,0.7352941176470589,1996.0,2023.0
+with_hkg,MAC,Macao SAR,gdp_growth,33,0.9705882352941176,1991.0,2023.0
+with_hkg,MAC,Macao SAR,gdp_pc,34,1.0,1990.0,2023.0
+with_hkg,MAC,Macao SAR,gdp_pc_index_1990,34,1.0,1990.0,2023.0
+with_hkg,MAC,Macao SAR,rtfpna,34,1.0,1990.0,2023.0
+with_hkg,MAC,Macao SAR,rtfpna_index_1990,34,1.0,1990.0,2023.0
+with_hkg,MAC,Macao SAR,tfp_growth_rtfpna,33,0.9705882352941176,1991.0,2023.0
+with_hkg,MAC,Macao SAR,import_share,34,1.0,1990.0,2023.0
+with_hkg,MAC,Macao SAR,trade_share,34,1.0,1990.0,2023.0
+with_hkg,MAC,Macao SAR,credit_share,32,0.9411764705882353,1990.0,2021.0
+with_hkg,MAC,Macao SAR,inflation,25,0.7352941176470589,1999.0,2023.0
+with_hkg,MAC,Macao SAR,kaopen_used,0,0.0,,
+with_hkg,MAC,Macao SAR,wgi_inst_quality,25,0.7352941176470589,1996.0,2023.0
+with_hkg,MNG,Mongolia,gdp_growth,33,0.9705882352941176,1991.0,2023.0
+with_hkg,MNG,Mongolia,gdp_pc,34,1.0,1990.0,2023.0
+with_hkg,MNG,Mongolia,gdp_pc_index_1990,34,1.0,1990.0,2023.0
+with_hkg,MNG,Mongolia,rtfpna,34,1.0,1990.0,2023.0
+with_hkg,MNG,Mongolia,rtfpna_index_1990,34,1.0,1990.0,2023.0
+with_hkg,MNG,Mongolia,tfp_growth_rtfpna,33,0.9705882352941176,1991.0,2023.0
+with_hkg,MNG,Mongolia,import_share,34,1.0,1990.0,2023.0
+with_hkg,MNG,Mongolia,trade_share,34,1.0,1990.0,2023.0
+with_hkg,MNG,Mongolia,credit_share,31,0.9117647058823529,1991.0,2021.0
+with_hkg,MNG,Mongolia,inflation,17,0.5,2007.0,2023.0
+with_hkg,MNG,Mongolia,kaopen_used,29,0.8529411764705882,1995.0,2023.0
+with_hkg,MNG,Mongolia,wgi_inst_quality,25,0.7352941176470589,1996.0,2023.0
+with_hkg,TWN,Taiwan,gdp_growth,33,0.9705882352941176,1991.0,2023.0
+with_hkg,TWN,Taiwan,gdp_pc,34,1.0,1990.0,2023.0
+with_hkg,TWN,Taiwan,gdp_pc_index_1990,34,1.0,1990.0,2023.0
+with_hkg,TWN,Taiwan,rtfpna,34,1.0,1990.0,2023.0
+with_hkg,TWN,Taiwan,rtfpna_index_1990,34,1.0,1990.0,2023.0
+with_hkg,TWN,Taiwan,tfp_growth_rtfpna,33,0.9705882352941176,1991.0,2023.0
+with_hkg,TWN,Taiwan,import_share,34,1.0,1990.0,2023.0
+with_hkg,TWN,Taiwan,trade_share,34,1.0,1990.0,2023.0
+with_hkg,TWN,Taiwan,credit_share,34,1.0,1990.0,2023.0
+with_hkg,TWN,Taiwan,inflation,34,1.0,1990.0,2023.0
+with_hkg,TWN,Taiwan,kaopen_used,0,0.0,,
+with_hkg,TWN,Taiwan,wgi_inst_quality,25,0.7352941176470589,1996.0,2023.0
+with_hkg,HKG,Hong Kong SAR,gdp_growth,33,0.9705882352941176,1991.0,2023.0
+with_hkg,HKG,Hong Kong SAR,gdp_pc,34,1.0,1990.0,2023.0
+with_hkg,HKG,Hong Kong SAR,gdp_pc_index_1990,34,1.0,1990.0,2023.0
+with_hkg,HKG,Hong Kong SAR,rtfpna,34,1.0,1990.0,2023.0
+with_hkg,HKG,Hong Kong SAR,rtfpna_index_1990,34,1.0,1990.0,2023.0
+with_hkg,HKG,Hong Kong SAR,tfp_growth_rtfpna,33,0.9705882352941176,1991.0,2023.0
+with_hkg,HKG,Hong Kong SAR,import_share,34,1.0,1990.0,2023.0
+with_hkg,HKG,Hong Kong SAR,trade_share,34,1.0,1990.0,2023.0
+with_hkg,HKG,Hong Kong SAR,credit_share,32,0.9411764705882353,1990.0,2021.0
+with_hkg,HKG,Hong Kong SAR,inflation,18,0.5294117647058824,2006.0,2023.0
+with_hkg,HKG,Hong Kong SAR,kaopen_used,34,1.0,1990.0,2023.0
+with_hkg,HKG,Hong Kong SAR,wgi_inst_quality,25,0.7352941176470589,1996.0,2023.0

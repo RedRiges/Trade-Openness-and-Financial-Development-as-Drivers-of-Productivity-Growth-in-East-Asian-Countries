@@ -1,0 +1,5 @@
+analysis_id,model_id,sample_flag,finance_measure,include_ln_tfp_l1,inference_type,term,term_role,is_headline_term,coef,se,p_value,n_obs,n_industries,n_blocks,block_starts,is_significant_5pct,is_positive
+rq3_finance_mechanism,A,post1999,private_credit_to_gdp,1,panel_hac,finance_term_private_credit,finance_mechanism,1,0.07198080265362548,0.027086913467137024,0.007874561386320719,52,13,4,1999|2002|2005|2008,1,1
+rq3_finance_mechanism,B,post1999,bank_assets_to_gdp,1,panel_hac,finance_term_bank_assets,finance_mechanism,1,0.04962175317734216,0.01704207818539469,0.003594451380966931,52,13,4,1999|2002|2005|2008,1,1
+rq3_finance_mechanism,C,post1999,private_credit_to_gdp,0,panel_hac,finance_term_private_credit,finance_mechanism,1,0.06235665046844918,0.022972060182015815,0.006638468446769666,52,13,4,1999|2002|2005|2008,1,1
+rq3_finance_mechanism,D,post1998,private_credit_to_gdp,1,panel_hac,finance_term_private_credit,finance_mechanism,1,0.023216074235289076,0.026178231460220528,0.37516152215664056,65,13,5,1996|1999|2002|2005|2008,0,1

@@ -1,0 +1,4 @@
+Title: Real GDP Growth, 1990-2023
+
+Caption note:
+Sources: Penn World Table 11.0 (GGDC), rgdpna. Note: Growth rates are computed as 100 × Δln(x).

@@ -1,0 +1,4 @@
+Title: Trade Openness (Trade/GDP)
+
+Caption note:
+Sources: World Bank WDI (NE.TRD.GNFS.ZS); Taiwan supplemented from DGBAS.

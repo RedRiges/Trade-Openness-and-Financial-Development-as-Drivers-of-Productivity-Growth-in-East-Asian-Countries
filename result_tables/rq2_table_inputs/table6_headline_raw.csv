@@ -1,0 +1,7 @@
+model_id,coef,se,p_value,cell,n_obs,n_countries,n_years,country_fe,year_fe,background_controls,openness_credit_controls,se_type_main,group_id,outcome_id,timing_id
+A,0.0096668805374181,0.0058226858784769,0.0968722407299787,"0.0097*
+[0.0058]",126,4,33,Yes,Yes,No,No,HAC,intermediate_peers,tfp_growth_rtfpna,post_ge_1999
+B,0.0094616501360562,0.0059679218813739,0.1128714184007225,"0.0095
+[0.0060]",126,4,33,Yes,Yes,Yes,No,HAC,intermediate_peers,tfp_growth_rtfpna,post_ge_1999
+C,0.0212456429249318,0.008135120867761,0.009012088230683,"0.0212***
+[0.0081]",126,4,33,Yes,Yes,Yes,Yes,HAC,intermediate_peers,tfp_growth_rtfpna,post_ge_1999

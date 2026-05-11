@@ -1,0 +1,3 @@
+spec_id,sample_name,n_obs,n_countries,b_open_x_credit_base,p_open_x_credit_base,b_open_x_credit_excess,p_open_x_credit_excess
+EA_MAIN_RTFPNA,east_asia_ex_hkg,188,6,0.32800939432999016,0.059358073717176565,-0.7193415765858312,0.014006472238893395
+EA_MAIN_TFPCD,east_asia_ex_hkg,188,6,0.28838831923658365,0.08101158778572089,-0.6177723545540347,0.03722128410855975

@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "code-and-analysis"
+version = "0.1.0"
+description = "Data pipeline and descriptive/regression scripts for the thesis project."
+authors = ["Makar Shakhov"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.13,<3.14"
+numpy = ">=2.0"
+pandas = ">=2.2"
+matplotlib = ">=3.9"
+openpyxl = ">=3.1"
+odfpy = ">=1.4.1"
+xlrd = ">=2.0.1"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"

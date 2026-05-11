@@ -1,0 +1,11 @@
+sample,variable,n_total,n_missing,missing_share
+baseline_ex_hkg,gdp_growth,204,6,0.029411764705882353
+baseline_ex_hkg,gdp_pc_index_1990,204,0,0.0
+baseline_ex_hkg,rtfpna_index_1990,204,0,0.0
+baseline_ex_hkg,tfp_growth_rtfpna,204,6,0.029411764705882353
+baseline_ex_hkg,import_share,204,0,0.0
+baseline_ex_hkg,trade_share,204,0,0.0
+baseline_ex_hkg,credit_share,204,11,0.05392156862745098
+baseline_ex_hkg,inflation,204,30,0.14705882352941177
+baseline_ex_hkg,kaopen_used,204,73,0.35784313725490197
+baseline_ex_hkg,wgi_inst_quality,204,54,0.2647058823529412

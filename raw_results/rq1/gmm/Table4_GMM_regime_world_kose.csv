@@ -1,0 +1,3 @@
+"profile","trade_share","open_x_fin","ewn_integration_share","ar2_p","hansen_p","observations","countries","instruments","selection_note"
+"kaopen_off","0.0665** [0.0311]","-0.0254 [0.0157]","",0.170870194039023,0.0783088045721461,1186,117,18,"fallback_diag_only"
+"kaopen_on","0.0596* [0.0307]","-0.0200 [0.0137]","0.0005 [0.0004]",0.373141088422842,0.120312713630026,1101,109,20,"fallback_diag_only"

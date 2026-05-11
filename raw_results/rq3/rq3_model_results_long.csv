@@ -1,0 +1,15 @@
+analysis_id,model_id,sample_flag,finance_measure,include_ln_tfp_l1,inference_type,term,term_role,is_headline_term,coef,se,p_value,n_obs,n_industries,n_blocks,block_starts
+rq3_finance_mechanism,A,post1999,private_credit_to_gdp,1,industry_cluster,finance_term_private_credit,finance_mechanism,1,0.07198080265362548,0.030704148015079136,0.019061052594305516,52,13,4,1999|2002|2005|2008
+rq3_finance_mechanism,A,post1999,private_credit_to_gdp,1,industry_cluster,ln_tfp_l1,lag_control,0,-0.27478187806537147,0.1085717770995066,0.011377754683109463,52,13,4,1999|2002|2005|2008
+rq3_finance_mechanism,A,post1999,private_credit_to_gdp,1,panel_hac,finance_term_private_credit,finance_mechanism,1,0.07198080265362548,0.027086913467137024,0.007874561386320719,52,13,4,1999|2002|2005|2008
+rq3_finance_mechanism,A,post1999,private_credit_to_gdp,1,panel_hac,ln_tfp_l1,lag_control,0,-0.27478187806537147,0.0977116437814108,0.004920829275158679,52,13,4,1999|2002|2005|2008
+rq3_finance_mechanism,B,post1999,bank_assets_to_gdp,1,industry_cluster,finance_term_bank_assets,finance_mechanism,1,0.04962175317734216,0.02007425831573152,0.013439347086002307,52,13,4,1999|2002|2005|2008
+rq3_finance_mechanism,B,post1999,bank_assets_to_gdp,1,industry_cluster,ln_tfp_l1,lag_control,0,-0.2785239670688743,0.11085174908074957,0.011985168433902271,52,13,4,1999|2002|2005|2008
+rq3_finance_mechanism,B,post1999,bank_assets_to_gdp,1,panel_hac,finance_term_bank_assets,finance_mechanism,1,0.04962175317734216,0.01704207818539469,0.003594451380966931,52,13,4,1999|2002|2005|2008
+rq3_finance_mechanism,B,post1999,bank_assets_to_gdp,1,panel_hac,ln_tfp_l1,lag_control,0,-0.2785239670688743,0.09834594051208939,0.0046245694409248386,52,13,4,1999|2002|2005|2008
+rq3_finance_mechanism,C,post1999,private_credit_to_gdp,0,industry_cluster,finance_term_private_credit,finance_mechanism,1,0.06235665046844918,0.01951794556071888,0.0013990993860364318,52,13,4,1999|2002|2005|2008
+rq3_finance_mechanism,C,post1999,private_credit_to_gdp,0,panel_hac,finance_term_private_credit,finance_mechanism,1,0.06235665046844918,0.022972060182015815,0.006638468446769666,52,13,4,1999|2002|2005|2008
+rq3_finance_mechanism,D,post1998,private_credit_to_gdp,1,industry_cluster,finance_term_private_credit,finance_mechanism,1,0.023216074235289076,0.03280583264814563,0.47914319382360726,65,13,5,1996|1999|2002|2005|2008
+rq3_finance_mechanism,D,post1998,private_credit_to_gdp,1,industry_cluster,ln_tfp_l1,lag_control,0,-0.19933698989383705,0.10144795381792787,0.04942363846730912,65,13,5,1996|1999|2002|2005|2008
+rq3_finance_mechanism,D,post1998,private_credit_to_gdp,1,panel_hac,finance_term_private_credit,finance_mechanism,1,0.023216074235289076,0.026178231460220528,0.37516152215664056,65,13,5,1996|1999|2002|2005|2008
+rq3_finance_mechanism,D,post1998,private_credit_to_gdp,1,panel_hac,ln_tfp_l1,lag_control,0,-0.19933698989383705,0.0924089957448955,0.030996571080121108,65,13,5,1996|1999|2002|2005|2008

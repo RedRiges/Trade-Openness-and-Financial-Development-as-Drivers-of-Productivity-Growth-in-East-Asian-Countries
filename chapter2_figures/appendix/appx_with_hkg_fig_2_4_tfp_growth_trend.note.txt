@@ -1,0 +1,4 @@
+Title: TFP Growth, PWT TFP measure, 3-Year Moving Average
+
+Caption note:
+Sources: Penn World Table 11.0 (GGDC), rtfpna. Note: Growth rates are computed as 100 × Δln(x).

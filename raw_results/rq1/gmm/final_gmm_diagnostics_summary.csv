@@ -1,0 +1,5 @@
+"table_id","sample_name","profile","n_obs","n_countries","n_instr","ar2_p","hansen_p","hansen_status","evidence_tier","selection_note","ar2_status"
+"Table4_GMM_regime_world_kose","world","kaopen_off",1186,117,18,0.170870194039023,0.0783088045721461,"informative_pass","supportive","fallback_diag_only","informative_pass"
+"Table4_GMM_regime_world_kose","world","kaopen_on",1101,109,20,0.373141088422842,0.120312713630026,"informative_pass","supportive","fallback_diag_only","informative_pass"
+"Table5_GMM_regime_eastasia_kose","east_asia_ex_hkg","kaopen_off",66,6,9,0.839003209595327,,"unavailable_df0_or_na","exploratory","headline_supportive_or_exploratory","informative_pass"
+"Table5_GMM_regime_eastasia_kose","east_asia_ex_hkg","kaopen_on",43,4,10,0.967672421838648,,"unavailable_df0_or_na","exploratory","best_near_core","informative_pass"

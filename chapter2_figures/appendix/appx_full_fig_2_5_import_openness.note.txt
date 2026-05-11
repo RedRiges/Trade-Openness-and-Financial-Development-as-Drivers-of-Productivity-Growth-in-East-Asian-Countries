@@ -1,0 +1,4 @@
+Title: Import Openness (Imports/GDP)
+
+Caption note:
+Sources: World Bank WDI (NE.IMP.GNFS.ZS); Taiwan supplemented from DGBAS.

@@ -1,0 +1,4 @@
+Title: TFP Index, Penn World Table measure, 1990=100
+
+Caption note:
+Sources: Penn World Table 11.0 (GGDC), rtfpna.

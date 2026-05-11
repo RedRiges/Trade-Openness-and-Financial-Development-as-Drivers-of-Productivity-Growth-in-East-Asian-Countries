@@ -1,0 +1,5 @@
+"table_id","sample_name","profile","scheme_id","time_mode","laglimits","openvar","estimator","gmm_step","horizon_y","tfp_var","anchor_year","start_year","end_year","main_open_var","main_fin_var","threshold_c0"
+"Table4_GMM_regime_world_kose","world","kaopen_off","E4","T1","2-4","none","pdynmc_difference_gmm","two_step_robust",3,"rtfpna",1990,1990,2023,"trade_share","credit_share",1
+"Table4_GMM_regime_world_kose","world","kaopen_on","E4","T1","2-4","ewn_integration_share","pdynmc_difference_gmm","two_step_robust",3,"rtfpna",1990,1990,2023,"trade_share","credit_share",1
+"Table5_GMM_regime_eastasia_kose","east_asia_ex_hkg","kaopen_off","E6","T3","2-2","open_x_credit_excess","pdynmc_difference_gmm","two_step_robust",3,"rtfpna",1990,1990,2023,"import_share","credit_share",1
+"Table5_GMM_regime_eastasia_kose","east_asia_ex_hkg","kaopen_on","E6","T3","2-2","open_x_credit_excess","pdynmc_difference_gmm","two_step_robust",3,"rtfpna",1990,1990,2023,"import_share","credit_share",1
